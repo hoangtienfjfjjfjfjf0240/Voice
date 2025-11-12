@@ -1,0 +1,5 @@
+{
+  "name": "Voice Localizer – Gemini",
+  "description": "An application to extract, transcribe, translate, and regenerate human voices from video or audio files using the Gemini API. All outputs are generated for local download.",
+  "requestFramePermissions": []
+}
